@@ -1,8 +1,8 @@
 # Eight Arms, One Ramen Pot — "Tako Taisho's Lunch Rush"
 
-[![make.fun](https://img.shields.io/badge/make.fun-Eight%20Arms%2C%20One%20Ramen%20Pot-orange)](https://make.fun/competitions/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
-[![rank](https://img.shields.io/badge/rank-blind%20rounds-blue)](https://make.fun/competitions/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
-[![reward](https://img.shields.io/badge/reward-%242.01%20pool-gold)](https://make.fun/competitions/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/anjayammar74-ship-it/makefun-ramen-205/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/anjayammar74-ship-it/makefun-ramen-205/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
 A procedural Python (PIL) illustration, drawn at 2x and downscaled to a
 1024x1024 PNG at `/output/entry.png`: a focused octopus chef in a hachimaki
